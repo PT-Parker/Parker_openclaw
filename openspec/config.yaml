@@ -1,0 +1,28 @@
+schema: spec-driven
+
+context: |
+  Tech stack: Next.js (React) + TypeScript + Tailwind CSS
+  Package manager: pnpm
+  Runtime: GitHub Codespace
+  Project path: /workspaces/parker_openclaw
+  AI coding assistant: Parker_AI助理 (OpenClaw, Antigravity model)
+  Language: 繁體中文 for documentation, English for code
+  Build: next build (Turbopack)
+  Dev server: PORT=3000 pnpm dev
+  Git: auto commit + push after implementation
+
+rules:
+  proposal:
+    - 用繁體中文撰寫
+    - 明確列出影響範圍
+    - 包含回滾計劃
+  specs:
+    - 使用 Given/When/Then 格式撰寫場景
+    - 用繁體中文撰寫需求描述
+  design:
+    - 包含元件結構圖
+    - 說明資料流和狀態管理
+    - 使用 Tailwind CSS 設計 UI
+  tasks:
+    - 每個任務要小而聚焦
+    - 包含驗證標準
